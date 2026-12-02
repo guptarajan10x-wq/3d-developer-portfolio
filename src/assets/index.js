@@ -52,6 +52,24 @@ import ai_synthetica from "./ai/ai_synthetica.jpg";
 import ai_cybernetic from "./ai/ai_cybernetic.jpg";
 import ai_autonomous from "./ai/ai_autonomous.jpg";
 
+import card_01_commercial from "./ai work/card_01_commercial.jpg";
+import card_02_cinematic from "./ai work/card_02_cinematic.jpg";
+import card_03_3d_animation from "./ai work/card_03_3d_animation.jpg";
+import card_04_youtube from "./ai work/card_04_youtube.jpg";
+import card_05_music_vfx from "./ai work/card_05_music_vfx.jpg";
+
+import thumb_01_commercial from "./ai work/thumb_01_commercial.jpg";
+import thumb_02_cinematic from "./ai work/thumb_02_cinematic.jpg";
+import thumb_03_3d_animation from "./ai work/thumb_03_3d_animation.jpg";
+import thumb_04_youtube from "./ai work/thumb_04_youtube.jpg";
+import thumb_05_music_vfx from "./ai work/thumb_05_music_vfx.jpg";
+
+import video_01_commercial from "./ai work/work_01_commercial.mp4";
+import video_02_cinematic from "./ai work/work_02_cinematic.mp4";
+import video_03_3d_animation from "./ai work/work_03_3d_animation.mp4";
+import video_04_youtube from "./ai work/work_04_youtube.mp4";
+import video_05_music_vfx from "./ai work/work_05_music_vfx.mp4";
+
 export {
   logo,
   backend,
@@ -99,4 +117,19 @@ export {
   ai_synthetica,
   ai_cybernetic,
   ai_autonomous,
+  card_01_commercial,
+  card_02_cinematic,
+  card_03_3d_animation,
+  card_04_youtube,
+  card_05_music_vfx,
+  thumb_01_commercial,
+  thumb_02_cinematic,
+  thumb_03_3d_animation,
+  thumb_04_youtube,
+  thumb_05_music_vfx,
+  video_01_commercial,
+  video_02_cinematic,
+  video_03_3d_animation,
+  video_04_youtube,
+  video_05_music_vfx,
 };

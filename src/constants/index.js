@@ -19,13 +19,27 @@ import {
   commercial_3d,
   cinematic_doc,
   music_vfx,
-  social_motion,
   ai_video,
   ai_lays,
   ai_neural_horizon,
   ai_synthetica,
   ai_cybernetic,
   ai_autonomous,
+  card_01_commercial,
+  card_02_cinematic,
+  card_03_3d_animation,
+  card_04_youtube,
+  card_05_music_vfx,
+  thumb_01_commercial,
+  thumb_02_cinematic,
+  thumb_03_3d_animation,
+  thumb_04_youtube,
+  thumb_05_music_vfx,
+  video_01_commercial,
+  video_02_cinematic,
+  video_03_3d_animation,
+  video_04_youtube,
+  video_05_music_vfx,
 } from "../assets";
 
 export const navLinks = [
@@ -167,19 +181,20 @@ const testimonials = [
 
 const projects = [
   {
-    name: "Aether X1 - 3D Product Commercial",
-    category: "3D Motion Graphics & Product Commercial",
+    number: "01",
+    name: "Commercial Brand Campaign",
+    category: "Commercial Promo & Motion Graphics",
     description:
-      "High-energy 3D product commercial and motion graphics package featuring kinetic typography, procedural Octane materials, dynamic camera moves, and custom sound design.",
-    deliverables: "3D Product Animation, Styleframe Design, Particle FX, Foley Sound Mixing",
-    stack: "Cinema 4D • After Effects • Octane Render",
+      "High-energy commercial promo featuring 3D product renders, kinetic typography, dynamic sound design, and broadcast pacing.",
+    deliverables: "Commercial Promo Direction, Kinetic Typography, 3D Product Renders, Sound Design & Audio Mastering",
+    stack: "Cinema 4D • After Effects • Octane • Premiere Pro",
     tags: [
       {
-        name: "aftereffects",
+        name: "commercial",
         color: "blue-text-gradient",
       },
       {
-        name: "cinema4d",
+        name: "motiondesign",
         color: "green-text-gradient",
       },
       {
@@ -187,19 +202,22 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: commercial_3d,
+    image: card_01_commercial,
+    thumbnail: thumb_01_commercial,
+    video: video_01_commercial,
     source_code_link: "#showreel",
   },
   {
-    name: "The Relic - Cinematic Documentary",
-    category: "Narrative Video Editing & Color Science",
+    number: "02",
+    name: "Cinematic Narrative & Travel Film",
+    category: "Narrative Editing & Color Science",
     description:
-      "Pacing-driven video editing and post-production for narrative video, featuring multi-cam synchronization, rhythm-based cuts, and cinematic DaVinci Resolve color grading.",
-    deliverables: "Multi-Cam Sync, Narrative Assembly, LUT Creation, Dialogue Cleanup",
-    stack: "Premiere Pro • DaVinci Resolve • Audition",
+      "Story-driven visual edit with advanced color grading in DaVinci Resolve, seamless speed ramps, and evocative ambient soundscape.",
+    deliverables: "Story-Driven Narrative Assembly, DaVinci Resolve Color Grade, Speed Ramp Transitions, Ambient Sound Design",
+    stack: "DaVinci Resolve • Premiere Pro • Audition",
     tags: [
       {
-        name: "premierepro",
+        name: "cinematic",
         color: "blue-text-gradient",
       },
       {
@@ -211,55 +229,90 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: cinematic_doc,
+    image: card_02_cinematic,
+    thumbnail: thumb_02_cinematic,
+    video: video_02_cinematic,
     source_code_link: "#showreel",
   },
   {
-    name: "Cyberpunk Neon Riot - Music VFX",
-    category: "Visual Effects Compositing & Kinetic Animation",
+    number: "03",
+    name: "3D Product & Logo Animation",
+    category: "Photorealistic 3D Modeling & Motion",
     description:
-      "Fast-paced promotional video featuring stylized visual effects, 3D particle simulations, glitch transitions, and beat-synced kinetic title sequences.",
-    deliverables: "Holographic Title Design, Chromatic Aberration FX, Beat-Sync Transitions",
-    stack: "Blender • After Effects • Photoshop",
+      "Photorealistic 3D modeling and motion design rendered in Blender, composited with custom lighting and particles in After Effects.",
+    deliverables: "Photorealistic 3D Modeling, Blender Procedural Shaders, Custom Studio Lighting, Particle Compositing",
+    stack: "Blender • After Effects • Octane Render • Photoshop",
     tags: [
       {
-        name: "blender",
+        name: "blender3d",
         color: "blue-text-gradient",
       },
       {
-        name: "vfx",
+        name: "3danimation",
         color: "green-text-gradient",
-      },
-      {
-        name: "motiondesign",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: music_vfx,
-    source_code_link: "#showreel",
-  },
-  {
-    name: "Inspire The Future - Motion Campaign",
-    category: "Brand Motion Identity & Social Deliverables",
-    description:
-      "Multi-platform commercial motion identity and social campaign featuring 3D glassmorphic elements, kinetic typography, and multi-aspect exports (16:9, 9:16, 1:1).",
-    deliverables: "Social Reel Versions (9:16 & 16:9), Animated Typography, MOGRT Package",
-    stack: "After Effects • Illustrator • Premiere Pro",
-    tags: [
-      {
-        name: "motiongraphics",
-        color: "blue-text-gradient",
       },
       {
         name: "aftereffects",
-        color: "green-text-gradient",
-      },
-      {
-        name: "socialcampaign",
         color: "pink-text-gradient",
       },
     ],
-    image: social_motion,
+    image: card_03_3d_animation,
+    thumbnail: thumb_03_3d_animation,
+    video: video_03_3d_animation,
+    source_code_link: "#showreel",
+  },
+  {
+    number: "04",
+    name: "High-Retention YouTube Content",
+    category: "Creator Content & Retention Editing",
+    description:
+      "Fast-paced creator content with animated captions, motion graphics callouts, sound effects, and viewer-hook retention edits.",
+    deliverables: "High-Retention Pacing Structure, Animated Dynamic Captions, Motion Graphics Callouts, Foley SFX",
+    stack: "Premiere Pro • After Effects • Illustrator",
+    tags: [
+      {
+        name: "youtube",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "retentionediting",
+        color: "green-text-gradient",
+      },
+      {
+        name: "motiongraphics",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: card_04_youtube,
+    thumbnail: thumb_04_youtube,
+    video: video_04_youtube,
+    source_code_link: "#showreel",
+  },
+  {
+    number: "05",
+    name: "Music Video & Visual FX",
+    category: "Visual Effects & Camera Tracking",
+    description:
+      "Stylized music video edit with 3D camera tracking, neon visual effects, rotoscoping, glitch transitions, and beat-matched cuts.",
+    deliverables: "3D Camera Tracking, Neon VFX Overlays, Precision Rotoscoping, Beat-Matched Glitch Transitions",
+    stack: "After Effects • Mocha Pro • Blender • Premiere Pro",
+    tags: [
+      {
+        name: "musicvideo",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "visualfx",
+        color: "green-text-gradient",
+      },
+      {
+        name: "cameratracking",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: card_05_music_vfx,
+    thumbnail: thumb_05_music_vfx,
+    video: video_05_music_vfx,
     source_code_link: "#showreel",
   },
 ];
